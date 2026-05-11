@@ -1,0 +1,13 @@
+# rime_ice.custom.yaml
+# 功能：指定英文单词自动上屏
+# 配合 lua/auto_commit_english.lua 使用
+# 词库文件：lua/auto_commit_english.dict.yaml 和 lua/auto_commit_chinese.dict.yaml
+
+patch:
+  # 默认英文标点
+  switches:
+    - name: ascii_punct
+      reset: 1
+
+  # 处理器列表，在最前面添加自动上屏处理器
+  "engine/processors/@before 0": lua_processor@*auto_commit_english

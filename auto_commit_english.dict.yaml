@@ -1,0 +1,447 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 自动上屏的英文单词词库
+# 配合 auto_commit_english.lua 使用
+# 修改后重新部署即可生效
+#
+# 格式：每行 "单词\t单词"（tab 分隔）
+# 以 # 开头的行为注释
+#
+--- 
+name: auto_commit_english
+version: "2026-05-11"
+sort: by_weight
+...
+# ===== 常用单词 =====
+hello	hello
+world	world
+test	test
+
+# ===== Rust 关键字 =====
+as	as
+async	async
+await	await
+break	break
+const	const
+continue	continue
+crate	crate
+dyn	dyn
+else	else
+enum	enum
+extern	extern
+false	false
+fn	fn
+for	for
+if	if
+impl	impl
+in	in
+let	let
+loop	loop
+match	match
+mod	mod
+move	move
+mut	mut
+pub	pub
+ref	ref
+return	return
+self	self
+Self	Self
+static	static
+struct	struct
+super	super
+trait	trait
+true	true
+type	type
+unsafe	unsafe
+use	use
+where	where
+while	while
+yield	yield
+
+# ===== Rust 标准库类型 =====
+Arc	Arc
+Box	Box
+Cow	Cow
+HashMap	HashMap
+HashSet	HashSet
+Option	Option
+Rc	Rc
+Result	Result
+String	String
+VecDeque	VecDeque
+BTreeMap	BTreeMap
+BTreeSet	BTreeSet
+BinaryHeap	BinaryHeap
+Cell	Cell
+Duration	Duration
+Instant	Instant
+LinkedList	LinkedList
+Mutex	Mutex
+Path	Path
+PathBuf	PathBuf
+RwLock	RwLock
+SystemTime	SystemTime
+Vec	Vec
+
+# ===== Bevy 引擎核心 =====
+App	App
+AssetServer	AssetServer
+Assets	Assets
+Bundle	Bundle
+Camera	Camera
+Camera2d	Camera2d
+Camera3d	Camera3d
+ChildOf	ChildOf
+Children	Children
+ClearColor	ClearColor
+Commands	Commands
+Component	Component
+DefaultPlugins	DefaultPlugins
+Entity	Entity
+Event	Event
+EventReader	EventReader
+EventWriter	EventWriter
+Handle	Handle
+InsertBundle	InsertBundle
+Mesh	Mesh
+Name	Name
+Parent	Parent
+Plugin	Plugin
+Query	Query
+QueryState	QueryState
+Res	Res
+ResMut	ResMut
+Resource	Resource
+Scene	scene
+Shader	Shader
+Sprite	Sprite
+State	State
+States	States
+SubApp	SubApp
+SystemParam	SystemParam
+Time	Time
+Timer	Timer
+Transform	Transform
+Visibility	Visibility
+Window	Window
+World	World
+
+# ===== Bevy 变换与数学 =====
+GlobalTransform	GlobalTransform
+Transform	Transform
+Vec2	Vec2
+Vec3	Vec3
+Vec4	Vec4
+Quat	Quat
+Mat3	Mat3
+Mat4	Mat4
+IRect2	IRect2
+URect2	URect2
+Rect	Rect
+UVec2	UVec2
+UVec3	UVec3
+UVec4	UVec4
+IVec2	IVec2
+IVec3	IVec3
+IVec4	IVec4
+Dir2	Dir2
+Dir3	Dir3
+
+# ===== Bevy 渲染 =====
+Color	Color
+ColorMaterial	ColorMaterial
+DirectionalLight	DirectionalLight
+AmbientLight	AmbientLight
+PointLight	PointLight
+SpotLight	SpotLight
+Material	Material
+Mesh2d	Mesh2d
+Mesh3d	Mesh3d
+PbrBundle	PbrBundle
+SpriteBundle	SpriteBundle
+StandardMaterial	StandardMaterial
+TextureAtlas	TextureAtlas
+TextureAtlasLayout	TextureAtlasLayout
+UiImage	UiImage
+UiTextureAtlas	UiTextureAtlas
+
+# ===== Bevy UI =====
+Button	Button
+Interaction	Interaction
+Node	Node
+Style	Style
+UiRect	UiRect
+Val	Val
+BorderColor	BorderColor
+BackgroundColor	BackgroundColor
+BorderRadius	BorderRadius
+Display	Display
+FlexDirection	FlexDirection
+JustifyContent	JustifyContent
+AlignItems	AlignItems
+AlignContent	AlignContent
+PositionType	PositionType
+Overflow	Overflow
+ZIndex	ZIndex
+
+# ===== Bevy 音频 =====
+AudioPlayer	AudioPlayer
+AudioSink	AudioSink
+AudioSource	AudioSource
+PlaybackSettings	PlaybackSettings
+
+# ===== Bevy 动画 =====
+AnimationClip	AnimationClip
+AnimationGraph	AnimationGraph
+AnimationPlayer	AnimationPlayer
+AnimationTransitions	AnimationTransitions
+
+# ===== Bevy 输入 =====
+Axis	Axis
+ButtonInput	ButtonInput
+KeyCode	KeyCode
+MouseButton	MouseButton
+Input	Input
+
+# ===== Bevy 物理（rapier） =====
+RigidBody	RigidBody
+Collider	Collider
+ColliderDebugColor	ColliderDebugColor
+GravityScale	GravityScale
+Velocity	Velocity
+Sensor	Sensor
+LockedAxes	LockedAxes
+Friction	Friction
+Restitution	Restitution
+Damping	Damping
+Ccd	Ccd
+
+# ===== Bevy 状态与场景 =====
+NextState	NextState
+OnEnter	OnEnter
+OnExit	OnExit
+OnTransition	OnTransition
+InState	InState
+StateTransition	StateTransition
+DynamicScene	DynamicScene
+SceneRoot	SceneRoot
+SceneSpawner	SceneSpawner
+
+# ===== Bevy 事件 =====
+Event	Event
+Events	Events
+EventReader	EventReader
+EventWriter	EventWriter
+CursorMoved	CursorMoved
+CursorEntered	CursorEntered
+CursorLeft	CursorLeft
+
+# ===== Bevy 拾取 =====
+Pointer	Pointer
+Drag	Drag
+DragStart	DragStart
+DragEnd	DragEnd
+DragEnter	DragEnter
+DragLeave	DragLeave
+DragDrop	DragDrop
+DragOver	DragOver
+PickingBehavior	PickingBehavior
+
+# ===== Bevy 几何体 =====
+Circle	Circle
+Sphere	Sphere
+Cuboid	Cuboid
+Cylinder	Cylinder
+Capsule2d	Capsule2d
+Capsule3d	Capsule3d
+Cone	Cone
+Plane	Plane
+Torus	Torus
+RegularPolygon	RegularPolygon
+Triangle2d	Triangle2d
+Triangle3d	Triangle3d
+ConvexPolygon	ConvexPolygon
+Extrusion	Extrusion
+Annulus	Annulus
+CircularSector	CircularSector
+CircularSegment	CircularSegment
+ConicalFrustum	ConicalFrustum
+Rhombus	Rhombus
+
+# ===== Bevy ECS 过滤器 =====
+Added	Added
+Changed	Changed
+Removed	Removed
+With	With
+Without	Without
+AnyOf	AnyOf
+Or	Or
+
+# ===== Bevy 其他常用 =====
+Gizmos	Gizmos
+ShapeConfig	ShapeConfig
+SpatialBundle	SpatialBundle
+SpriteBundle	SpriteBundle
+PbrBundle	PbrBundle
+TextBundle	TextBundle
+TextSection	TextSection
+TextColor	TextColor
+TextStyle	TextStyle
+Font	Font
+Handle	Handle
+Image	Image
+Texture	Texture
+RenderLayers	RenderLayers
+RenderOrder	RenderOrder
+Pickable	Pickable
+FocusPolicy	FocusPolicy
+ComputedNode	ComputedNode
+BackgroundColor	BackgroundColor
+
+# ===== 通用编程关键字 =====
+abstract	abstract
+assert	assert
+assert_eq	assert_eq
+assert_ne	assert_ne
+boolean	boolean
+byte	byte
+catch	catch
+char	char
+class	class
+debug	debug
+default	default
+delete	delete
+double	double
+echo	echo
+elif	elif
+ensure	ensure
+except	except
+extends	extends
+final	final
+finally	finally
+float	float
+format	format
+get	get
+goto	goto
+implements	implements
+import	import
+instanceof	instanceof
+int	int
+interface	interface
+long	long
+native	native
+new	new
+null	null
+nil	nil
+package	package
+panic	panic
+println	println
+private	private
+protected	protected
+public	public
+raise	raise
+short	short
+static	static
+strictfp	strictfp
+super	super
+switch	switch
+synchronized	synchronized
+this	this
+throw	throw
+throws	throws
+transient	transient
+try	try
+typeof	typeof
+unsigned	unsigned
+using	using
+var	var
+virtual	virtual
+void	void
+volatile	volatile
+while	while
+
+# ===== 常用缩写 =====
+TODO	TODO
+FIXME	FIXME
+NOTE	NOTE
+HACK	HACK
+XXX	XXX
+JSON	JSON
+HTTP	HTTP
+HTTPS	HTTPS
+HTML	HTML
+CSS	CSS
+SQL	SQL
+TCP	TCP
+UDP	UDP
+SSH	SSH
+TLS	TLS
+SSL	SSL
+DNS	DNS
+URL	URL
+URI	URI
+UUID	UUID
+UTF	UTF
+ASCII	ASCII
+GPU	GPU
+CPU	CPU
+RAM	RAM
+ROM	ROM
+IDE	IDE
+API	API
+SDK	SDK
+CLI	CLI
+GUI	GUI
+OS	OS
+FS	FS
+IO	IO
+DTO	DTO
+ORM	ORM
+CRUD	CRUD
+MVC	MVC
+MVVM	MVVM
+REST	REST
+SOAP	SOAP
+GraphQL	GraphQL
+WebSocket	WebSocket
+OAuth	OAuth
+JWT	JWT
+MD5	MD5
+SHA	SHA
+RSA	RSA
+AES	AES
+XML	XML
+YAML	YAML
+TOML	TOML
+CSV	CSV
+PNG	PNG
+JPG	JPG
+GIF	GIF
+SVG	SVG
+WEBP	WEBP
+MP4	MP4
+AVI	AVI
+MKV	MKV
+PDF	PDF
+ZIP	ZIP
+TAR	TAR
+GZ	GZ
+BIN	BIN
+HEX	HEX
+RGB	RGB
+RGBA	RGBA
+HSV	HSV
+HSL	HSL
+HDR	HDR
+SSR	SSR
+MSAA	MSAA
+FPS	FPS
+LPS	LPS
+DPI	DPI
+PPI	PPI
+EOF	EOF
+NAN	NAN
+INF	INF
+PI	PI
+EULER	EULER

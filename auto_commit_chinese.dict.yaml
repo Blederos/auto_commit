@@ -1,0 +1,153 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 自动上屏的中文词句词库
+# 格式：拼音\t中文（tab 分隔）
+# 输入拼音后直接上屏对应的中文，无需选词
+# 修改后重新部署即可生效
+#
+# 注意：编码不能重复，如有歧义请使用更长的拼音
+#
+---
+name: auto_commit_chinese
+version: "2026-05-11"
+sort: by_weight
+...
+# ===== 日常用语 =====
+nihao	你好
+xiexie	谢谢
+duibuqi	对不起
+meiguanxi	没关系
+zaijian	再见
+huanying	欢迎
+bukeqi	不客气
+
+# ===== 简短回复 =====
+haode	好的
+xingde	行的
+bushi	不是
+meiyou	没有
+keyi	可以
+buyong	不用
+buxing	不行
+duide	对的
+meiwenti	没问题
+zhidaole	知道了
+mingbaile	明白了
+dongle	懂了
+buzhidao	不知道
+
+# ===== 时间频率 =====
+xianzai	现在
+mashang	马上
+dengyixia	等一下
+gangcai	刚才
+mingtian	明天
+houtian	后天
+zuotian	昨天
+jintian	今天
+yihou	以后
+yiqian	以前
+
+# ===== 编程相关：开发流程 =====
+daima	代码
+gongcheng	工程
+biancheng	编程
+ceshi	测试
+shuju	数据
+kongzhi	控制
+fangfa	方法
+hanshu	函数
+leixing	类型
+bianliang	变量
+cuowu	错误
+wenti	问题
+jiejue	解决
+gengxin	更新
+xiugai	修改
+shanchu	删除
+tianjia	添加
+chazhao	查找
+tihuan	替换
+fuzhi	复制
+niantie	粘贴
+baocun	保存
+dakai	打开
+guanbi	关闭
+yunxing	运行
+tiaoshi	调试
+bianyi	编译
+muban	模板
+peizhi	配置
+canshu	参数
+fanhu	返回
+shuchu	输出
+shuru	输入
+jieshou	接收
+fasong	发送
+qingqiu	请求
+xiangying	响应
+jiekou	接口
+fuwu	服务
+zhuce	注册
+denglu	登录
+tuichu	退出
+mima	密码
+yonghu	用户
+quanxian	权限
+yanzheng	验证
+shouquan	授权
+jiami	加密
+jiemi	解密
+shili	示例
+shuoming	说明
+buzhou	步骤
+liucheng	流程
+gongneng	功能
+mokuai	模块
+zujian	组件
+cengji	层级
+buju	布局
+yangshi	样式
+zhuti	主题
+beijing	背景
+yanse	颜色
+ziti	字体
+daxiao	大小
+kuandu	宽度
+gaodu	高度
+juli	距离
+bianju	边距
+neibianju	内边距
+waibianju	外边距
+donghua	动画
+guodu	过渡
+xiaoguo	效果
+jiaohu	交互
+shijian	事件
+dianji	点击
+shuangji	双击
+huadong	滑动
+changan	长按
+tuodong	拖动
+suofang	缩放
+xuanzhuan	旋转
+pingyi	平移
+touming	透明
+zhezhao	遮罩
+fuzhu	辅助
+gongju	工具
+caidan	菜单
+anniu	按钮
+shurukuang	输入框
+xiala	下拉
+xuanze	选择
+fuxuan	复选
+danxuan	单选
+tishi	提示
+tanchu	弹出
+queren	确认
+quxiao	取消
+jinggao	警告
+chenggong	成功
+shibai	失败
